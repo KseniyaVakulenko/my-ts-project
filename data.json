@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Игровая мышь RGB",
+      "price": 2500,
+      "inStock": true,
+      "category": "electronics"
+    },
+    {
+      "id": "2",
+      "name": "Клавиатура",
+      "price": 4500,
+      "inStock": false,
+      "category": "electronics"
+    }
+  ]
+}

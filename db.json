@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Игровая мышь RGB",
+      "price": 2500,
+      "inStock": true,
+      "category": "electronics"
+    },
+    {
+      "id": "2",
+      "name": "Механическая клавиатура",
+      "price": 4500,
+      "inStock": true,
+      "category": "electronics"
+    },
+    {
+      "id": "3",
+      "name": "Коврик для мыши",
+      "price": 500,
+      "inStock": false,
+      "category": "electronics"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "customer@example.com",
+      "role": "customer"
+    }
+  ]
+}
